@@ -1,0 +1,9 @@
+{
+    "parents": {
+        "curves/quadratic": "curves",
+        "curves/cubic": "curves",
+        "curves/quartic": "curves",
+        "curves/quintic": "curves",
+        "curves/n-order": "curves"
+    }
+}

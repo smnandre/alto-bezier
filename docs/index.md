@@ -15,13 +15,14 @@ operations work the same way across every curve type.
 ## Curves
 
 - [All curves](curves/index.md)
-- [Quadratic](curves/quadratic.md)
-- [Cubic](curves/cubic.md)
-- [Quartic](curves/quartic.md)
-- [Quintic](curves/quintic.md)
-- [N-order](curves/n-order.md)
 
-## Usage
+## Guides
 
 - [Operations](operations.md)
 - [Recipes](recipes.md)
+
+## Package
+
+- [Changelog](https://github.com/altophp/bezier/blob/main/CHANGELOG.md): release history.
+- [Contributing](https://github.com/altophp/bezier/blob/main/CONTRIBUTING.md): prepare and validate a change.
+- [Support](https://github.com/altophp/bezier/blob/main/SUPPORT.md): ask a question or report a problem.
